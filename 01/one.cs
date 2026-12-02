@@ -28,8 +28,9 @@ try
     {
         return b.Count - a.Count;
     });
-    int result = values[0].ID * values[1].ID * values[2].ID;
-    Console.WriteLine(result);
+    int part1Result = values[0].ID * values[1].ID * values[2].ID;
+    int part2Result = values[values.Count - 1].ID * values[values.Count - 2].ID * values[values.Count - 3].ID;
+    Console.WriteLine($"P1: {part1Result} P2: {part2Result}");
 }
 catch (IOException e)
 {
